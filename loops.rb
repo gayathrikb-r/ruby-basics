@@ -24,7 +24,7 @@
 # end
 # 5.times do |num|
 # puts "#{num}"
-# end
+# en
 
 5.upto(10) {|num|print("#{num} ")}
 puts
